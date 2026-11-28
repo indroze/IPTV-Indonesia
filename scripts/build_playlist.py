@@ -94,6 +94,14 @@ def main() -> int:
             json.dumps(status, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
 
+    if status is not None:
+        alive = sum(1 for item in status.values() if item["alive"])
+        if alive * 2 < len(status):
+            # Jaringan yang dipakai mengecek kemungkinan diblokir: jangan sampai
+            # playlist jadi kosong karena hasil tes yang tidak bisa dipercaya.
+            print("PERINGATAN: mayoritas stream gagal dites, playlist tidak difilter.")
+            status = None
+
     text, count = render(config, status)
     PLAYLIST_FILE.write_text(text, encoding="utf-8")
 

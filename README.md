@@ -22,6 +22,14 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 - **🌍 News** (8): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
 
+## URL playlist (untuk tempel di aplikasi)
+
+```
+https://raw.githubusercontent.com/indroze/IPTV-Indonesia/main/playlist.m3u
+```
+
+URL ini langsung bisa dipakai di OTT Navigator dan TiviMate. Isinya ikut ter-update setiap workflow harian menyelesaikan pengecekan stream.
+
 ## Cara pakai di OTT Navigator
 
 1. Buka OTT Navigator → **Playlist** → **+** → **M3U playlist**.
