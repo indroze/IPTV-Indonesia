@@ -61,3 +61,15 @@ https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-name="NASA TV" tvg-country="US" tvg-language="en" group-title="🌍 Sports & Lifestyle",NASA TV
 https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-id="TV1" tvg-name="TV1" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",TV1
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
+#EXTINF:-1 tvg-id="TV2" tvg-name="TV2" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",TV2
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="Okey" tvg-name="Okey" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Okey
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+#EXTINF:-1 tvg-id="Sukan RTM" tvg-name="Sukan RTM" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Sukan RTM
+https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/playlist.m3u8?id=4
+#EXTINF:-1 tvg-id="Berita RTM" tvg-name="Berita RTM" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Berita RTM
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+#EXTINF:-1 tvg-name="Maah TV" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Maah TV
+https://hls.maahtv.live/hls/stream.m3u8

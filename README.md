@@ -21,6 +21,17 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 - **🇮🇩 Lifestyle** (5): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV
 - **🌍 News** (9): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
+- **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
+
+## Soal Astro SuperSport (ASSP) dan EPL
+
+Astro SuperSport (ASSP 1–5) memang channel yang biasa menayangkan EPL, tapi itu channel berbayar Astro/Sooka. Saya sudah cari di daftar stream publik (iptv-org): yang terdaftar untuk Malaysia hanya channel RTM (TV1, TV2, Berita RTM, Okey), **tidak ada ASSP** — karena memang tidak ada siaran ASSP yang dipublikasikan bebas. Yang beredar di internet cuma restream ilegal, dan playlist ini tidak memuatnya.
+
+Yang bisa saya tambahkan dari Malaysia justru channel gratis resmi RTM (semua sudah dicek hidup dan bisa diputar tanpa header khusus):
+
+- **TV1, TV2, Okey, Berita RTM** — hiburan dan berita RTM
+- **Sukan RTM** — channel olahraga RTM (sepak bola lokal, badminton, SEA Games, dsb; bukan EPL)
+- **Maah TV** — channel keagamaan/kebudayaan
 
 ## Soal EPL, Liga Champions, LaLiga, Serie A, dan HBO
 
@@ -64,6 +75,14 @@ https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml
 ```
 
 URL ini sudah tertulis di header `playlist.m3u` (`url-tvg` / `x-tvg-url`), jadi biasanya terdeteksi otomatis. EPG tersebut memuat jadwal harian untuk channel Indonesia **dan** beberapa channel internasional (DW English, France 24 English, Bloomberg TV, CNA, BBC News, dll). Channel yang `tvg-id`-nya tidak ada di EPG itu tetap bisa diputar, hanya jadwalnya kosong.
+
+Untuk channel 🇲🇾 Malaysia, tambahkan EPG kedua ini secara manual (Settings → EPG → Add EPG):
+
+```
+https://raw.githubusercontent.com/AqFad2811/epg/main/rtmklik.xml
+```
+
+`tvg-id` channel RTM sudah disamakan dengan EPG itu, yaitu nama channelnya: `TV1`, `TV2`, `Okey`, `Sukan RTM`, `Berita RTM`.
 
 ## Update / tambah channel
 
