@@ -1,0 +1,79 @@
+# IPTV Indonesia
+
+Playlist M3U channel Indonesia + internasional (news, film/hiburan, lifestyle, sports) lengkap dengan EPG, siap dipakai di **OTT Navigator** dan **TiviMate**.
+
+Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalikan playlist HLS dibuang, yang hidup dipertahankan. Channel yang memerlukan header khusus (referer / user-agent) sengaja tidak dimasukkan supaya bisa diputar apa adanya tanpa setting tambahan.
+
+## Isi project
+
+| File | Keterangan |
+| --- | --- |
+| `playlist.m3u` | Playlist siap pakai (hasil generate) |
+| `data/channels.json` | Daftar channel: sumber data yang kamu edit |
+| `scripts/build_playlist.py` | Generator playlist + pengecekan stream |
+| `status.json` | Hasil cek terakhir (dibuat oleh `--check`) |
+| `.github/workflows/update.yml` | Cek otomatis tiap hari kalau repo di-push ke GitHub |
+
+## Daftar channel
+
+- **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV
+- **🇮🇩 Film & Hiburan** (8): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV
+- **🇮🇩 Lifestyle** (5): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV
+- **🌍 News** (8): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Arabiya, Bloomberg TV+, Tagesschau
+- **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
+
+## Cara pakai di OTT Navigator
+
+1. Buka OTT Navigator → **Playlist** → **+** → **M3U playlist**.
+2. Tempel URL playlist (kalau sudah di-hosting, mis. raw GitHub), atau pilih **Local file** dan buka `playlist.m3u`.
+3. Setelah playlist masuk, buka **Settings → EPG** dan tempel URL EPG di bawah (kalau tidak terdeteksi otomatis).
+
+## Cara pakai di TiviMate
+
+1. **Settings → Playlists → Add playlist → M3U playlist**.
+2. Masukkan URL `playlist.m3u` (versi yang sudah di-hosting). Beberapa versi TiviMate juga bisa mengimpor file dari penyimpanan lewat pemilih file.
+3. **Settings → EPG → Add EPG**, masukkan URL EPG di bawah, lalu **Assign EPG** ke playlist tadi.
+
+Grup channel diambil dari `group-title`, jadi di TiviMate/OTT akan muncul grup 🇮🇩 News, 🇮🇩 Film & Hiburan, 🇮🇩 Lifestyle, 🌍 News, dan 🌍 Sports & Lifestyle.
+
+## EPG
+
+```
+https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml
+```
+
+URL ini sudah tertulis di header `playlist.m3u` (`url-tvg` / `x-tvg-url`), jadi biasanya terdeteksi otomatis. EPG tersebut memuat jadwal harian untuk channel Indonesia **dan** beberapa channel internasional (DW English, France 24 English, Bloomberg TV, CNA, BBC News, dll). Channel yang `tvg-id`-nya tidak ada di EPG itu tetap bisa diputar, hanya jadwalnya kosong.
+
+## Update / tambah channel
+
+Edit `data/channels.json`, lalu:
+
+```sh
+python3 scripts/build_playlist.py           # bangun playlist.m3u saja
+python3 scripts/build_playlist.py --check   # tes dulu, stream mati dibuang, hasil ke status.json
+```
+
+Format satu channel:
+
+```json
+{
+  "name": "Nama Channel",
+  "id": "ChannelId.id",
+  "group": "🇮🇩 News",
+  "country": "ID",
+  "language": "id",
+  "logo": "https://.../logo.png",
+  "url": "https://.../index.m3u8"
+}
+```
+
+`id` harus sama dengan `channel id` di EPG kalau ingin jadwalnya muncul. Field `logo` opsional (boleh dihilangkan). Urutan grup mengikuti array `groups`.
+
+Kalau repo ini di-push ke GitHub, workflow `update.yml` menjalankan `--check` tiap hari jam 03:00 UTC, menulis ulang `playlist.m3u` tanpa channel mati, dan commit perubahannya. Playlist di raw GitHub otomatis ikut ter-update.
+
+## Catatan
+
+- Yang dikumpulkan hanya stream yang memang dipublikasikan bebas (situs resmi penyiar atau mirror publik), bukan stream langganan. Channel premium berbayar (Sportstars, SPOTV, beIN, Vision+/MNC, dsb.) sengaja tidak dimasukkan — pakai playlist dari provider resmi kamu untuk itu.
+- Channel olahraga Indonesia yang gratis dan publik saat ini tidak ada; TVRI dan Moji sesekali menayangkan olahraga, dan Red Bull TV untuk sport internasional.
+- Beberapa stream (Moji, MDTV lewat dens.tv) dibatasi untuk wilayah Indonesia, jadi kalau diakses dari luar negeri bisa gagal.
+- URL stream bisa mati kapan saja. Jalankan `build_playlist.py --check` untuk memfilter yang mati, atau minta saya cek dan perbaiki.

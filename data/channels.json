@@ -1,0 +1,248 @@
+{
+  "name": "IPTV Indonesia",
+  "epg": [
+    "https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml"
+  ],
+  "groups": [
+    "🇮🇩 News",
+    "🇮🇩 Film & Hiburan",
+    "🇮🇩 Lifestyle",
+    "🌍 News",
+    "🌍 Sports & Lifestyle"
+  ],
+  "channels": [
+    {
+      "name": "TVRI",
+      "id": "TVRI.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8"
+    },
+    {
+      "name": "TVRI World",
+      "id": "TVRIWorld.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "en",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8"
+    },
+    {
+      "name": "Metro TV",
+      "id": "MetroTV.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
+    },
+    {
+      "name": "Magna Channel",
+      "id": "MagnaChannel.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8"
+    },
+    {
+      "name": "CNN Indonesia",
+      "id": "CNNIndonesia.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "id": "CNBCIndonesia.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
+    },
+    {
+      "name": "Nusantara TV",
+      "id": "NusantaraTV.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8"
+    },
+    {
+      "name": "Trans TV",
+      "id": "TransTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
+    },
+    {
+      "name": "Trans7",
+      "id": "Trans7.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
+    },
+    {
+      "name": "RTV",
+      "id": "RTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8"
+    },
+    {
+      "name": "Moji",
+      "id": "Moji.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8"
+    },
+    {
+      "name": "MDTV",
+      "id": "MDTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8"
+    },
+    {
+      "name": "BTV",
+      "id": "BTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8"
+    },
+    {
+      "name": "Garuda TV",
+      "id": "GarudaTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8"
+    },
+    {
+      "name": "BRTV",
+      "id": "BRTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8"
+    },
+    {
+      "name": "Indonesiana TV",
+      "id": "IndonesianaTV.id",
+      "group": "🇮🇩 Lifestyle",
+      "country": "ID",
+      "language": "id",
+      "url": "https://tvstreamcast.com/indonesiana.m3u8"
+    },
+    {
+      "name": "Dens Food Channel",
+      "id": "DensFoodChannel.id",
+      "group": "🇮🇩 Lifestyle",
+      "country": "ID",
+      "language": "id",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8"
+    },
+    {
+      "name": "Music Information Channel",
+      "id": "MusicInformationChannel.id",
+      "group": "🇮🇩 Lifestyle",
+      "country": "ID",
+      "language": "id",
+      "url": "https://mic.siar.us/mic/live/mic.m3u8"
+    },
+    {
+      "name": "TV Mu",
+      "id": "TVMu.id",
+      "group": "🇮🇩 Lifestyle",
+      "country": "ID",
+      "language": "id",
+      "url": "https://e.siar.us/live/tvmu.m3u8"
+    },
+    {
+      "name": "DAAI TV",
+      "id": "DAAITV.id",
+      "group": "🇮🇩 Lifestyle",
+      "country": "ID",
+      "language": "id",
+      "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8"
+    },
+    {
+      "name": "DW English",
+      "id": "DWEnglish.id",
+      "group": "🌍 News",
+      "country": "DE",
+      "language": "en",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    },
+    {
+      "name": "DW Español",
+      "group": "🌍 News",
+      "country": "DE",
+      "language": "es",
+      "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8"
+    },
+    {
+      "name": "France 24 English",
+      "id": "France24English.id",
+      "group": "🌍 News",
+      "country": "FR",
+      "language": "en",
+      "url": "https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8"
+    },
+    {
+      "name": "France 24 Français",
+      "group": "🌍 News",
+      "country": "FR",
+      "language": "fr",
+      "url": "https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8"
+    },
+    {
+      "name": "Al Jazeera Arabic",
+      "group": "🌍 News",
+      "country": "QA",
+      "language": "ar",
+      "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8"
+    },
+    {
+      "name": "Al Arabiya",
+      "group": "🌍 News",
+      "country": "AE",
+      "language": "ar",
+      "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+    },
+    {
+      "name": "Bloomberg TV+",
+      "id": "BloombergTV.id",
+      "group": "🌍 News",
+      "country": "US",
+      "language": "en",
+      "url": "https://www.bloomberg.com/media-manifest/streams/us.m3u8"
+    },
+    {
+      "name": "Tagesschau",
+      "group": "🌍 News",
+      "country": "DE",
+      "language": "de",
+      "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+    },
+    {
+      "name": "Red Bull TV",
+      "group": "🌍 Sports & Lifestyle",
+      "country": "AT",
+      "language": "en",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+    },
+    {
+      "name": "NASA TV",
+      "group": "🌍 Sports & Lifestyle",
+      "country": "US",
+      "language": "en",
+      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"
+    }
+  ]
+}

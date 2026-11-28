@@ -1,0 +1,61 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml" x-tvg-url="https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml"
+#EXTINF:-1 tvg-id="TVRI.id" tvg-name="TVRI" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",TVRI
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 tvg-id="TVRIWorld.id" tvg-name="TVRI World" tvg-country="ID" tvg-language="en" group-title="🇮🇩 News",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1 tvg-id="MetroTV.id" tvg-name="Metro TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Metro TV
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MagnaChannel.id" tvg-name="Magna Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Magna Channel
+https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-name="CNN Indonesia" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",CNN Indonesia
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-name="CNBC Indonesia" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",CNBC Indonesia
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="NusantaraTV.id" tvg-name="Nusantara TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Nusantara TV
+https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TransTV.id" tvg-name="Trans TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",Trans TV
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Trans7.id" tvg-name="Trans7" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",Trans7
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTV.id" tvg-name="RTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",RTV
+https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
+#EXTINF:-1 tvg-id="Moji.id" tvg-name="Moji" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",Moji
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 tvg-id="MDTV.id" tvg-name="MDTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",MDTV
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+#EXTINF:-1 tvg-id="BTV.id" tvg-name="BTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BTV
+https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+#EXTINF:-1 tvg-id="GarudaTV.id" tvg-name="Garuda TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",Garuda TV
+https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
+#EXTINF:-1 tvg-id="BRTV.id" tvg-name="BRTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BRTV
+https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
+#EXTINF:-1 tvg-id="IndonesianaTV.id" tvg-name="Indonesiana TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Indonesiana TV
+https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 tvg-id="DensFoodChannel.id" tvg-name="Dens Food Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Dens Food Channel
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1 tvg-id="MusicInformationChannel.id" tvg-name="Music Information Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Music Information Channel
+https://mic.siar.us/mic/live/mic.m3u8
+#EXTINF:-1 tvg-id="TVMu.id" tvg-name="TV Mu" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",TV Mu
+https://e.siar.us/live/tvmu.m3u8
+#EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",DAAI TV
+https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
+#EXTINF:-1 tvg-id="DWEnglish.id" tvg-name="DW English" tvg-country="DE" tvg-language="en" group-title="🌍 News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-name="DW Español" tvg-country="DE" tvg-language="es" group-title="🌍 News",DW Español
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1 tvg-id="France24English.id" tvg-name="France 24 English" tvg-country="FR" tvg-language="en" group-title="🌍 News",France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+#EXTINF:-1 tvg-name="France 24 Français" tvg-country="FR" tvg-language="fr" group-title="🌍 News",France 24 Français
+https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Arabic" tvg-country="QA" tvg-language="ar" group-title="🌍 News",Al Jazeera Arabic
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-name="Al Arabiya" tvg-country="AE" tvg-language="ar" group-title="🌍 News",Al Arabiya
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.id" tvg-name="Bloomberg TV+" tvg-country="US" tvg-language="en" group-title="🌍 News",Bloomberg TV+
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-name="Tagesschau" tvg-country="DE" tvg-language="de" group-title="🌍 News",Tagesschau
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-name="Red Bull TV" tvg-country="AT" tvg-language="en" group-title="🌍 Sports & Lifestyle",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-name="NASA TV" tvg-country="US" tvg-language="en" group-title="🌍 Sports & Lifestyle",NASA TV
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
