@@ -10,9 +10,10 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 | --- | --- |
 | `playlist.m3u` | Playlist siap pakai (hasil generate) |
 | `data/channels.json` | Daftar channel: sumber data yang kamu edit |
+| `data/dead.json` | Arsip channel yang dihapus otomatis karena mati |
 | `scripts/build_playlist.py` | Generator playlist + pengecekan stream |
-| `status.json` | Hasil cek terakhir (dibuat oleh `--check`) |
-| `.github/workflows/update.yml` | Cek otomatis tiap hari kalau repo di-push ke GitHub |
+| `status.json` | Hasil tes terakhir per channel |
+| `.github/workflows/update.yml` | Tes otomatis tiap hari jam 00:00 WIB |
 
 ## Daftar channel
 
@@ -92,8 +93,9 @@ https://raw.githubusercontent.com/AqFad2811/epg/main/rtmklik.xml
 Edit `data/channels.json`, lalu:
 
 ```sh
-python3 scripts/build_playlist.py           # bangun playlist.m3u saja
-python3 scripts/build_playlist.py --check   # tes dulu, stream mati dibuang, hasil ke status.json
+python3 scripts/build_playlist.py                   # bangun playlist.m3u saja
+python3 scripts/build_playlist.py --check           # tes dulu, yang mati tidak ikut ditulis
+python3 scripts/build_playlist.py --check --prune   # tes + hapus yang mati dari data
 ```
 
 Format satu channel:
@@ -112,7 +114,14 @@ Format satu channel:
 
 `id` harus sama dengan `channel id` di EPG kalau ingin jadwalnya muncul. Field `logo` opsional (boleh dihilangkan). Urutan grup mengikuti array `groups`.
 
-Kalau repo ini di-push ke GitHub, workflow `update.yml` menjalankan `--check` tiap hari jam 03:00 UTC, menulis ulang `playlist.m3u` tanpa channel mati, dan commit perubahannya. Playlist di raw GitHub otomatis ikut ter-update.
+Kalau repo ini di-push ke GitHub, workflow `update.yml` jalan **setiap hari jam 00:00 WIB** (cron GitHub pakai UTC, jadi ditulis `0 17 * * *` = 17:00 UTC). Tiap run:
+
+1. tes semua stream, 8 sekaligus, masing-masing 2× percobaan supaya stream yang cuma "ngadat" sesaat tidak ikut dibuang;
+2. channel yang mati tidak ditulis ke `playlist.m3u`, dan dengan `--prune` channel itu juga dihapus dari `data/channels.json` lalu dicatat di `data/dead.json` (beserta tanggal dihapus);
+3. hasil tes per channel ditulis ke `status.json` (jam cek, total, hidup, mati);
+4. semua perubahan di-commit dan di-push, jadi playlist di raw GitHub langsung ikut ter-update tanpa kamu buka app.
+
+Kalau lebih dari separuh stream gagal dites (misal runner GitHub kena blokir jaringan), script berhenti dengan peringatan dan **tidak mengubah apa pun** — supaya channel yang sehat tidak ikut terhapus gara-gara hasil tes yang salah. Kalau mau menjalankan lebih awal, buka tab **Actions** → *Update playlist* → **Run workflow**.
 
 ## Catatan
 
@@ -121,4 +130,4 @@ Kalau repo ini di-push ke GitHub, workflow `update.yml` menjalankan `--check` ti
 - Channel daerah biasanya tidak punya EPG; itu normal, gambarnya tetap jalan dan nama channel tetap muncul.
 - Channel olahraga Indonesia yang gratis dan publik saat ini tidak ada; TVRI dan Moji sesekali menayangkan olahraga, dan Red Bull TV untuk sport internasional.
 - Beberapa stream (Moji, MDTV lewat dens.tv) dibatasi untuk wilayah Indonesia, jadi kalau diakses dari luar negeri bisa gagal.
-- URL stream bisa mati kapan saja. Jalankan `build_playlist.py --check` untuk memfilter yang mati, atau minta saya cek dan perbaiki.
+- URL stream bisa mati kapan saja. Itu sudah ditangani otomatis: tiap jam 00:00 WIB workflow membuang channel mati dari playlist sekaligus dari `data/channels.json` (arsipnya di `data/dead.json`, jadi bisa dikembalikan kalau ternyata cuma gangguan sementara).
