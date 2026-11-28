@@ -18,10 +18,13 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 
 - **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV
 - **🇮🇩 Film & Hiburan** (8): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV
-- **🇮🇩 Lifestyle** (5): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV
-- **🌍 News** (9): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
+- **🇮🇩 Lifestyle** (7): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV, Rodja TV, Al Wafa Tarim TV
+- **🌍 News** (11): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
 - **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
+- **🇮🇩 Daerah** (23): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, Bungo TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV
+
+Total **64 channel**, semuanya sudah dicek satu per satu (HTTP 200 + mengembalikan playlist HLS) sebelum dimasukkan.
 
 ## Soal Astro SuperSport (ASSP) dan EPL
 
@@ -66,7 +69,7 @@ URL ini langsung bisa dipakai di OTT Navigator dan TiviMate. Isinya ikut ter-upd
 2. Masukkan URL `playlist.m3u` (versi yang sudah di-hosting). Beberapa versi TiviMate juga bisa mengimpor file dari penyimpanan lewat pemilih file.
 3. **Settings → EPG → Add EPG**, masukkan URL EPG di bawah, lalu **Assign EPG** ke playlist tadi.
 
-Grup channel diambil dari `group-title`, jadi di TiviMate/OTT akan muncul grup 🇮🇩 News, 🇮🇩 Film & Hiburan, 🇮🇩 Lifestyle, 🌍 News, dan 🌍 Sports & Lifestyle.
+Grup channel diambil dari `group-title`, jadi di TiviMate/OTT akan muncul grup 🇮🇩 News, 🇮🇩 Film & Hiburan, 🇮🇩 Lifestyle, 🇮🇩 Daerah, 🌍 News, 🌍 Sports & Lifestyle, dan 🇲🇾 Malaysia.
 
 ## EPG
 
@@ -113,7 +116,9 @@ Kalau repo ini di-push ke GitHub, workflow `update.yml` menjalankan `--check` ti
 
 ## Catatan
 
-- Yang dikumpulkan hanya stream yang memang dipublikasikan bebas (situs resmi penyiar atau mirror publik), bukan stream langganan. Channel premium berbayar (Sportstars, SPOTV, beIN, Vision+/MNC, dsb.) sengaja tidak dimasukkan — pakai playlist dari provider resmi kamu untuk itu.
+- Yang dikumpulkan hanya stream yang dipublikasikan bebas (CDN resmi penyiar atau mirror publik). **Restream ilegal channel berbayar tidak dimasukkan** — ASSP, HBO, Cinemax, beIN, Sportstars, SPOTV, Vision+/MNC — walaupun banyak beredar di internet: repo ini publik, jadi menyebarkannya melanggar hak siar, dan stream semacam itu rata-rata mati dalam hitungan hari sehingga playlist-nya cepat rusak. Untuk channel itu pakai app resmi providernya.
+- Semua channel dicek manual satu per satu sebelum masuk. Yang saya tolak karena sudah mati saat dicek: Huma Betang TV, Sampit TV, Selaparang TV, Sriwijaya TV, Jogja TV, TVKU, Matrix TV, Tegar TV, Dhamma TV, Online TV Nusantara, Biznet Lifestyle/Adventure/Kids, B1World/IDTV, BeritaSatu, serta Al Kass 1–4 (butuh token) dan GTV (butuh referer).
+- Channel daerah biasanya tidak punya EPG; itu normal, gambarnya tetap jalan dan nama channel tetap muncul.
 - Channel olahraga Indonesia yang gratis dan publik saat ini tidak ada; TVRI dan Moji sesekali menayangkan olahraga, dan Red Bull TV untuk sport internasional.
 - Beberapa stream (Moji, MDTV lewat dens.tv) dibatasi untuk wilayah Indonesia, jadi kalau diakses dari luar negeri bisa gagal.
 - URL stream bisa mati kapan saja. Jalankan `build_playlist.py --check` untuk memfilter yang mati, atau minta saya cek dan perbaiki.

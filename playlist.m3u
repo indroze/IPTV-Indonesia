@@ -39,6 +39,10 @@ https://mic.siar.us/mic/live/mic.m3u8
 https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
+#EXTINF:-1 tvg-name="Rodja TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Rodja TV
+https://rodjatv.com/rodjatv/live.m3u8
+#EXTINF:-1 tvg-name="Al Wafa Tarim TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Al Wafa Tarim TV
+https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.id" tvg-name="DW English" tvg-country="DE" tvg-language="en" group-title="🌍 News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-name="DW Español" tvg-country="DE" tvg-language="es" group-title="🌍 News",DW Español
@@ -57,6 +61,10 @@ https://www.bloomberg.com/media-manifest/streams/us.m3u8
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraEnglish.id" tvg-name="Al Jazeera English" tvg-country="QA" tvg-language="en" group-title="🌍 News",Al Jazeera English
 https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 tvg-name="France 24 Español" tvg-country="FR" tvg-language="es" group-title="🌍 News",France 24 Español
+https://static.france24.com/live/F24_ES_HI_HLS/live_tv.m3u8
+#EXTINF:-1 tvg-name="France 24 Arabic" tvg-country="FR" tvg-language="ar" group-title="🌍 News",France 24 Arabic
+https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8
 #EXTINF:-1 tvg-name="Red Bull TV" tvg-country="AT" tvg-language="en" group-title="🌍 Sports & Lifestyle",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-name="NASA TV" tvg-country="US" tvg-language="en" group-title="🌍 Sports & Lifestyle",NASA TV
@@ -73,3 +81,49 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/playlist.m3u8?id=4
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 tvg-name="Maah TV" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Dhoho TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Dhoho TV
+https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Duta TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Duta TV
+https://dutatv.siar.us/dutatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Ficom Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Ficom Channel
+https://v3.siar.us/ficomchannel/live/playlist.m3u8
+#EXTINF:-1 tvg-name="TV9 Nusantara" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",TV9 Nusantara
+https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Tabalong" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",TV Tabalong
+https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
+#EXTINF:-1 tvg-name="MQTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",MQTV
+https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Kilisuci TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Kilisuci TV
+https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+#EXTINF:-1 tvg-name="Ashiil TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Ashiil TV
+https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Banten TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Banten TV
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+#EXTINF:-1 tvg-name="BMSTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",BMSTV
+https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+#EXTINF:-1 tvg-name="Astro Blitar TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Astro Blitar TV
+https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Bungo TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Bungo TV
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+#EXTINF:-1 tvg-name="SMTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",SMTV
+https://e.siar.us/live/smtv.m3u8
+#EXTINF:-1 tvg-name="Radar Tasikmalaya TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Radar Tasikmalaya TV
+https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Jambi TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Jambi TV
+https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+#EXTINF:-1 tvg-name="Salira TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Salira TV
+https://live.salira.tv:3870/stream/play.m3u8
+#EXTINF:-1 tvg-name="Caruban TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Caruban TV
+https://stream.carubantv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Stara TV Jakarta" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Stara TV Jakarta
+https://jakarta.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Rinjani TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Rinjani TV
+https://rinjanitv.cloud/hls/tvkabel.m3u8
+#EXTINF:-1 tvg-name="UGTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",UGTV
+https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+#EXTINF:-1 tvg-name="U Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",U Channel
+https://srs.u-channel.tv/live/uchannel-tv.m3u8
+#EXTINF:-1 tvg-name="Surau TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Surau TV
+https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
+#EXTINF:-1 tvg-name="PKTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",PKTV
+https://streaming.id18.tunnel.my.id/hls/stream.m3u8
