@@ -231,6 +231,14 @@
       "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
     },
     {
+      "name": "Al Jazeera English",
+      "id": "AlJazeeraEnglish.id",
+      "group": "🌍 News",
+      "country": "QA",
+      "language": "en",
+      "url": "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8"
+    },
+    {
       "name": "Red Bull TV",
       "group": "🌍 Sports & Lifestyle",
       "country": "AT",

@@ -19,8 +19,21 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 - **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV
 - **🇮🇩 Film & Hiburan** (8): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV
 - **🇮🇩 Lifestyle** (5): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV
-- **🌍 News** (8): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Arabiya, Bloomberg TV+, Tagesschau
+- **🌍 News** (9): DW English, DW Español, France 24 English, France 24 Français, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
+
+## Soal EPL, Liga Champions, LaLiga, Serie A, dan HBO
+
+Kompetisi dan channel itu **tidak bisa** masuk playlist gratis, bukan karena saya belum cari, tapi karena hak siarnya dijual:
+
+- Di Indonesia siaran EPL, Liga Champions, LaLiga, dan Serie A ada di layanan berbayar (Vidio, beIN Sports lewat MNC Vision/K-Vision/Transvision, Champions TV). Kombinasi per kompetisi berubah tiap musim, jadi cek langsung di app penyedianya.
+- HBO, Cinemax, dan channel film premium lain ada di HBO Max atau paket TV kabel. Tidak ada siaran HLS publik yang legal untuk channel-channel ini.
+- Stream gratis yang mengaku menayangkan EPL atau HBO hampir semuanya restream ilegal: kualitas jelek, matinya dalam hitungan hari, dan sering dipakai menebar iklan/malware. Playlist ini sengaja tidak memuatnya.
+- TiviMate/OTT Navigator juga tidak bisa memutar layanan berbayar seperti Vidio atau HBO Max karena pakai DRM + login, jadi untuk itu pakai app resminya.
+
+Alternatif gratis yang legal untuk sepak bola Eropa: **UEFA.tv** (resmi UEFA, gratis, ada laga langsung kompetisi muda/women dan replay penuh), **FIFA+**, dan kanal highlight resmi liga di YouTube. Isinya bukan siaran langsung EPL/LaLiga penuh, tapi resmi dan tidak mati.
+
+Kalau nanti ada channel gratis-legal yang menayangkan sepak bola Eropa, tinggal tambahkan ke `data/channels.json`.
 
 ## URL playlist (untuk tempel di aplikasi)
 
