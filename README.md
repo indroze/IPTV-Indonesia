@@ -51,6 +51,11 @@ Sisanya sudah saya buka satu per satu, dan hasilnya justru tidak bisa dipakai:
 | beIN Sports A+ 1–3, F1 TV, TNT/TSN, Eurosport | manifest `.mpd` dengan **`cenc`/DRM (Widevine)** — tidak bisa didekripsi TiviMate/OTT Navigator |
 | Sky Sports EPL (proxy astatv id 712) | manifest DASH hidup, tapi **video dienkripsi `cenc` + ClearKey** — tetap tidak bisa diputar tanpa kunci |
 | HBO Cinemax | `http://125.227.210.55:1001/VideoInput/play.ts` — IP lama, http-only, tidak bisa dites |
+| Movie Club, Cinemachi, Thrill, Celestial Movies, HITS Movies, IMC, HITS, KIX, Lifetime, BBC Earth (Vision+) | sudah dicek ulang satu per satu di `dsgtq5sngxkde.cloudfront.net/<slug>/index.m3u8`: **semuanya HTTP 401** — pagar auth Vision+ berlaku untuk semua slug, termasuk movie |
+| tvN Movies (proxy `astatv` id 287) | manifest DASH hidup, tapi **Widevine + PlayReady (`cenc`)** — DRM |
+| AXN (280), Love Nature V+ (1082), MNC Entertainment (725) | manifest HLS **hidup** lewat proxy `astatv`, tapi channel-nya langganan — tidak dimasukkan |
+
+Catatan: kalau sebuah URL Vision+ "kelihatan hidup" di daftar lain, yang dijawab server tetap **401** untuk permintaan tanpa token langganan; yang biasanya hidup justru versi proxy `astatv` (AXN/Love Nature/MNC Ent) — dan itu channel berbayar juga.
 
 Jadi alasan tidak dimasukkan bukan cuma soal hak siar (channel itu berbayar), tapi juga teknis: hampir semuanya DRM atau butuh login Vision+ sehingga di TiviMate akan gagal walaupun ditulis di playlist.
 
