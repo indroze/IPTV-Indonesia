@@ -54,14 +54,6 @@
       "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8"
     },
     {
-      "name": "CNBC Indonesia",
-      "id": "CNBCIndonesia.id",
-      "group": "🇮🇩 News",
-      "country": "ID",
-      "language": "id",
-      "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
-    },
-    {
       "name": "Nusantara TV",
       "id": "NusantaraTV.id",
       "group": "🇮🇩 News",
@@ -377,13 +369,6 @@
       "country": "ID",
       "language": "id",
       "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8"
-    },
-    {
-      "name": "Bungo TV",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8"
     },
     {
       "name": "SMTV",
