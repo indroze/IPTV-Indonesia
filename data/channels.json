@@ -10,7 +10,8 @@
     "🌍 News",
     "🌍 Sports & Lifestyle",
     "🇲🇾 Malaysia",
-    "🇮🇩 Daerah"
+    "🇮🇩 Daerah",
+    "🌍 Movies & Entertainment"
   ],
   "channels": [
     {
@@ -544,6 +545,55 @@
         "referrer": "https://www.rctiplus.com/"
       },
       "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8"
+    },
+    {
+      "name": "Al Arabiya English",
+      "group": "🌍 News",
+      "country": "AE",
+      "language": "en",
+      "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8"
+    },
+    {
+      "name": "Aflam",
+      "group": "🌍 Movies & Entertainment",
+      "country": "SA",
+      "language": "ar",
+      "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8"
+    },
+    {
+      "name": "30A TV Classic Movies",
+      "group": "🌍 Movies & Entertainment",
+      "country": "US",
+      "language": "en",
+      "url": "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8"
+    },
+    {
+      "name": "48 Hours",
+      "group": "🌍 Movies & Entertainment",
+      "country": "US",
+      "language": "en",
+      "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8"
+    },
+    {
+      "name": "30A Luxe Life",
+      "group": "🌍 Movies & Entertainment",
+      "country": "US",
+      "language": "en",
+      "url": "https://30a-tv.com/feeds/vidaa/luxelife.m3u8"
+    },
+    {
+      "name": "Cape Town TV",
+      "group": "🌍 Movies & Entertainment",
+      "country": "ZA",
+      "language": "en",
+      "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8"
+    },
+    {
+      "name": "ARD-alpha",
+      "group": "🌍 Movies & Entertainment",
+      "country": "DE",
+      "language": "de",
+      "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
     }
   ]
 }

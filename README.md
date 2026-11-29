@@ -20,12 +20,13 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 - **🇮🇩 News** (8): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, Nusantara TV, Kompas TV, tvOne\*
 - **🇮🇩 Film & Hiburan** (12): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV, RCTI, SCTV, Indosiar, GTV\*
 - **🇮🇩 Lifestyle** (7): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV, Rodja TV, Al Wafa Tarim TV
-- **🌍 News** (11): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
+- **🌍 News** (12): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Al Arabiya English, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (3): Red Bull TV, NASA TV, beIN SPORTS XTRA
+- **🌍 Movies & Entertainment** (6): Aflam, 30A TV Classic Movies, 48 Hours, 30A Luxe Life, Cape Town TV, ARD-alpha
 - **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
 - **🇮🇩 Daerah** (23): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV, JTV Surabaya
 
-Total **70 channel**. Yang bertanda `*` (tvOne dan GTV) butuh header Referer/User-Agent, jadi hanya jalan di VLC/Kodi — lihat bagian di bawah. CNBC Indonesia dan Bungo TV sudah dibuang otomatis oleh job harian karena mati (arsip di `data/dead.json`).
+Total **77 channel**. Yang bertanda `*` (tvOne dan GTV) butuh header Referer/User-Agent, jadi hanya jalan di VLC/Kodi — lihat bagian di bawah. CNBC Indonesia dan Bungo TV sudah dibuang otomatis oleh job harian karena mati (arsip di `data/dead.json`).
 
 ## Tambahan dari repo dhanytv
 
@@ -60,6 +61,20 @@ Catatan: kalau sebuah URL Vision+ "kelihatan hidup" di daftar lain, yang dijawab
 Jadi alasan tidak dimasukkan bukan cuma soal hak siar (channel itu berbayar), tapi juga teknis: hampir semuanya DRM atau butuh login Vision+ sehingga di TiviMate akan gagal walaupun ditulis di playlist.
 
 Yang **bisa** dan sudah masuk dari daftar yang sama: **beIN SPORTS XTRA** (`bein-xtra-bein.amagi.tv`) — feed resmi beIN yang gratis dan disiarkan lewat distributor Amagi (channel FAST yang sama seperti di Tubi/Pluto), sudah terverifikasi hidup.
+
+### Scan ulang seluruh dhanytv.m3u (bagian internasional)
+
+Selain Indonesia dan Sports, saya sisir juga bagian Korea, India, Thailand, Filipina, Turki, UAE/Arab, Mesir, Saudi, Nigeria, Afrika Selatan, UK, US, dan Jerman. Hasilnya:
+
+| Kategori | Temuan |
+| --- | --- |
+| Hidup & legal → sudah masuk | Aflam (`shd-amg-fast.edgenextcdn.net`), 30A TV Classic Movies, 30A Luxe Life, 48 Hours (CBS lewat dai.google.com), Cape Town TV, ARD-alpha, Al Arabiya English |
+| 403 CloudFront (geo-block) | Premier Sports PH, 9X Jhakaas, 9X Tashan, Al Mashhad — servernya hidup tapi menolak IP luar negeri asalnya |
+| DRM `.mpd` cenc | Miramax, Movies Now, MNX HD, MN+ HD, Romedy Now, BBC First, Nat Geo Sharks, Travel & Adventure |
+| Vision+ (HTTP 401) | seluruh section Premium Movies, Documentary, Entertainment, News, China, dan Korea milik Vision+ |
+| Restream IP pribadi | `103.165.207.108`, `103.253.74.210`, `193.46.58.239`, `138.59.177.78`, `88.212.7.14`, `antm.dynu.net`, `mov3.co`, dsb — tidak dipakai |
+
+Jadi dari ~1000 entri di dhanytv, yang benar-benar hidup **dan** boleh dipakai untuk playlist publik cuma segelintir — sisanya kunci berbayar, DRM, atau geo-block.
 
 ## Soal Astro SuperSport (ASSP) dan EPL
 
