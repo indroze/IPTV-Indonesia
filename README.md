@@ -17,15 +17,15 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 
 ## Daftar channel
 
-- **🇮🇩 News** (8): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV, Kompas TV
+- **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, Nusantara TV, Kompas TV
 - **🇮🇩 Film & Hiburan** (11): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV, RCTI, SCTV, Indosiar
 - **🇮🇩 Lifestyle** (7): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV, Rodja TV, Al Wafa Tarim TV
 - **🌍 News** (11): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
-- **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
+- **🌍 Sports & Lifestyle** (3): Red Bull TV, NASA TV, beIN SPORTS XTRA
 - **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
-- **🇮🇩 Daerah** (24): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, Bungo TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV, JTV Surabaya
+- **🇮🇩 Daerah** (23): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV, JTV Surabaya
 
-Total **69 channel**.
+Total **68 channel**. CNBC Indonesia dan Bungo TV sudah dibuang otomatis oleh job harian karena mati (arsip di `data/dead.json`).
 
 ## Tambahan dari repo dhanytv
 
@@ -39,7 +39,22 @@ Saya pelajari <https://github.com/dhasap/dhanytv> (920+ channel, auto-update har
 | Indosiar | proxy `astatv.karaa.web.id` id 1053 | upstream proxy sedang mati (ENOTFOUND) |
 | JTV Surabaya | `http://122.248.43.242:1935/JTVSURABAYA` | http-only, belum bisa dites |
 
-Empat yang bertanda belum terverifikasi akan dipastikan oleh job harian: kalau memang mati, otomatis dibuang dari playlist dan dari `data/channels.json`. Repo itu juga memuat restream channel berbayar (Vision+, beIN, SPOTV, Sportstars, HBO, Sky Sports) lewat IP/proxy — itu tidak saya ambil, alasannya sama dengan catatan di bawah.
+Empat yang bertanda belum terverifikasi akan dipastikan oleh job harian: kalau memang mati, otomatis dibuang dari playlist dan dari `data/channels.json`.
+
+### Yang sengaja tidak diambil dari dhanytv, setelah diperiksa
+
+Sisanya sudah saya buka satu per satu, dan hasilnya justru tidak bisa dipakai:
+
+| Kanal | Hasil pemeriksaan |
+| --- | --- |
+| Sportstars 1/2, SPOTV 1/2, Soccer Channel, Fight Sports, beIN 1–3, IDX, SindoNews, Moji (Vision+) | `dsgtq5sngxkde.cloudfront.net/...` membalas **HTTP 401 Unauthorized** — butuh token langganan Vision+ |
+| beIN Sports A+ 1–3, F1 TV, TNT/TSN, Eurosport | manifest `.mpd` dengan **`cenc`/DRM (Widevine)** — tidak bisa didekripsi TiviMate/OTT Navigator |
+| Sky Sports EPL (proxy astatv id 712) | manifest DASH hidup, tapi **video dienkripsi `cenc` + ClearKey** — tetap tidak bisa diputar tanpa kunci |
+| HBO Cinemax | `http://125.227.210.55:1001/VideoInput/play.ts` — IP lama, http-only, tidak bisa dites |
+
+Jadi alasan tidak dimasukkan bukan cuma soal hak siar (channel itu berbayar), tapi juga teknis: hampir semuanya DRM atau butuh login Vision+ sehingga di TiviMate akan gagal walaupun ditulis di playlist.
+
+Yang **bisa** dan sudah masuk dari daftar yang sama: **beIN SPORTS XTRA** (`bein-xtra-bein.amagi.tv`) — feed resmi beIN yang gratis dan disiarkan lewat distributor Amagi (channel FAST yang sama seperti di Tubi/Pluto), sudah terverifikasi hidup.
 
 ## Soal Astro SuperSport (ASSP) dan EPL
 

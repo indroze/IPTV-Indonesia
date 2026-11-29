@@ -514,6 +514,13 @@
       "country": "ID",
       "language": "id",
       "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+    },
+    {
+      "name": "beIN SPORTS XTRA",
+      "group": "🌍 Sports & Lifestyle",
+      "country": "QA",
+      "language": "en",
+      "url": "https://bein-xtra-bein.amagi.tv/playlistR720P.m3u8"
     }
   ]
 }
