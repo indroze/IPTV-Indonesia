@@ -2,7 +2,7 @@
 
 Playlist M3U channel Indonesia + internasional (news, film/hiburan, lifestyle, sports) lengkap dengan EPG, siap dipakai di **OTT Navigator** dan **TiviMate**.
 
-Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalikan playlist HLS dibuang, yang hidup dipertahankan. Channel yang memerlukan header khusus (referer / user-agent) sengaja tidak dimasukkan supaya bisa diputar apa adanya tanpa setting tambahan.
+Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalikan playlist HLS dibuang, yang hidup dipertahankan. Channel yang butuh header khusus (referer / user-agent) tetap ikut di playlist yang sama, ditandai `#EXTVLCOPT`/`#KODIPROP` sehingga jalan di VLC/Kodi (TiviMate/OTT Player mengabaikan baris itu).
 
 ## Isi project
 
@@ -17,15 +17,15 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 
 ## Daftar channel
 
-- **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, Nusantara TV, Kompas TV
-- **🇮🇩 Film & Hiburan** (11): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV, RCTI, SCTV, Indosiar
+- **🇮🇩 News** (8): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, Nusantara TV, Kompas TV, tvOne\*
+- **🇮🇩 Film & Hiburan** (12): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV, RCTI, SCTV, Indosiar, GTV\*
 - **🇮🇩 Lifestyle** (7): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV, Rodja TV, Al Wafa Tarim TV
 - **🌍 News** (11): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (3): Red Bull TV, NASA TV, beIN SPORTS XTRA
 - **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
 - **🇮🇩 Daerah** (23): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV, JTV Surabaya
 
-Total **68 channel**. CNBC Indonesia dan Bungo TV sudah dibuang otomatis oleh job harian karena mati (arsip di `data/dead.json`).
+Total **70 channel**. Yang bertanda `*` (tvOne dan GTV) butuh header Referer/User-Agent, jadi hanya jalan di VLC/Kodi — lihat bagian di bawah. CNBC Indonesia dan Bungo TV sudah dibuang otomatis oleh job harian karena mati (arsip di `data/dead.json`).
 
 ## Tambahan dari repo dhanytv
 
@@ -122,7 +122,21 @@ Yang **memang berbeda** antar player:
 | DASH (`.mpd`) | tidak | terbatas | ya | ya |
 | Grup channel dari `group-title` | rapi | rapi | apa adanya | rapi |
 
-Konsekuensinya: channel yang butuh referer (mis. GTV lewat rctiplus, BeritaSatu, Mozaik) **bisa** jalan di VLC/Kodi tapi tidak di TiviMate/OTT Player — itu sebabnya playlist ini hanya memuat stream yang jalan tanpa header, supaya hasilnya sama di semua player. Kalau kamu mau versi khusus Kodi/VLC yang berisi channel ber-header, tinggal bilang; perlu file playlist terpisah plus penyesuaian script pengecekan supaya job harian tidak salah membuangnya.
+Konsekuensinya: channel yang butuh referer **bisa** jalan di VLC/Kodi tapi tidak di TiviMate/OTT Player. Karena itu channel seperti itu tetap digabung ke satu playlist yang sama, ditandai dengan direktif per-channel:
+
+```
+#EXTINF:-1 tvg-id="tvOne.id" ...,tvOne
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|User-Agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
+```
+
+- **VLC** membaca `#EXTVLCOPT:http-referrer` / `http-user-agent` → langsung jalan.
+- **Kodi** memakai `#KODIPROP:inputstream.adaptive.stream_headers` → jalan dengan InputStream Adaptive.
+- **TiviMate / OTT Player** mengabaikan baris itu, jadi channel tersebut gagal di sana — channel lain di playlist tetap normal, tidak terpengaruh.
+
+Saat ini yang memakai header: **tvOne** (dens.tv) dan **GTV** (rctiplus). Script juga mengirim header itu waktu mengecek, jadi job harian tidak salah membuangnya.
 
 ## EPG
 
@@ -160,11 +174,15 @@ Format satu channel:
   "country": "ID",
   "language": "id",
   "logo": "https://.../logo.png",
+  "headers": {
+    "referrer": "https://contoh.com/",
+    "user-agent": "Mozilla/5.0"
+  },
   "url": "https://.../index.m3u8"
 }
 ```
 
-`id` harus sama dengan `channel id` di EPG kalau ingin jadwalnya muncul. Field `logo` opsional (boleh dihilangkan). Urutan grup mengikuti array `groups`.
+`id` harus sama dengan `channel id` di EPG kalau ingin jadwalnya muncul. Field `logo` opsional (boleh dihilangkan). Field `headers` juga opsional: isi `referrer` dan/atau `user-agent` kalau stream-nya menolak tanpa header itu (script akan menulis `#EXTVLCOPT`/`#KODIPROP` dan memakai header yang sama saat mengecek). Urutan grup mengikuti array `groups`.
 
 Kalau repo ini di-push ke GitHub, workflow `update.yml` jalan **setiap hari jam 00:00 WIB** (cron GitHub pakai UTC, jadi ditulis `0 17 * * *` = 17:00 UTC). Tiap run:
 

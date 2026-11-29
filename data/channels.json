@@ -521,6 +521,29 @@
       "country": "QA",
       "language": "en",
       "url": "https://bein-xtra-bein.amagi.tv/playlistR720P.m3u8"
+    },
+    {
+      "name": "tvOne",
+      "id": "tvOne.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "headers": {
+        "referrer": "https://www.dens.tv/",
+        "user-agent": "DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1"
+      },
+      "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8"
+    },
+    {
+      "name": "GTV",
+      "id": "GTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "headers": {
+        "referrer": "https://www.rctiplus.com/"
+      },
+      "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8"
     }
   ]
 }

@@ -47,12 +47,39 @@ def extinf(channel: dict) -> str:
     return "#EXTINF:-1 " + " ".join(parts) + "," + name
 
 
-def probe(url: str) -> tuple[bool, str]:
-    """Satu percobaan: apakah URL masih mengembalikan playlist HLS."""
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-2047"},
+def extra_lines(channel: dict) -> list[str]:
+    """Baris header kustom untuk VLC (#EXTVLCOPT) dan Kodi (#KODIPROP).
+
+    TiviMate/OTT Player mengabaikan baris ini, jadi channel yang butuh header
+    hanya jalan di VLC/Kodi — sisanya di playlist tetap normal.
+    """
+    headers = channel.get("headers") or {}
+    referrer = headers.get("referrer", "")
+    user_agent = headers.get("user-agent", "")
+    lines = []
+    if referrer:
+        lines.append(f"#EXTVLCOPT:http-referrer={referrer}")
+    if user_agent:
+        lines.append(f"#EXTVLCOPT:http-user-agent={user_agent}")
+    stream_headers = "|".join(
+        f"{name}={value}"
+        for name, value in (("Referer", referrer), ("User-Agent", user_agent))
+        if value
     )
+    if stream_headers:
+        lines.append(f"#KODIPROP:inputstream.adaptive.stream_headers={stream_headers}")
+    return lines
+
+
+def probe(url: str, headers: dict | None = None) -> tuple[bool, str]:
+    """Satu percobaan: apakah URL masih mengembalikan playlist HLS."""
+    request_headers = {"User-Agent": "Mozilla/5.0", "Range": "bytes=0-2047"}
+    extra = headers or {}
+    if extra.get("referrer"):
+        request_headers["Referer"] = extra["referrer"]
+    if extra.get("user-agent"):
+        request_headers["User-Agent"] = extra["user-agent"]
+    request = urllib.request.Request(url, headers=request_headers)
     try:
         with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
             body = response.read(2048).decode("utf-8", "ignore")
@@ -64,11 +91,11 @@ def probe(url: str) -> tuple[bool, str]:
     return False, f"bukan playlist HLS ({content_type or 'tanpa content-type'})"
 
 
-def is_alive(url: str) -> tuple[bool, str]:
+def is_alive(url: str, headers: dict | None = None) -> tuple[bool, str]:
     """Dua percobaan, supaya stream yang cuma "ngadat" sesaat tidak ikut dibuang."""
     reason = ""
     for attempt in range(ATTEMPTS):
-        alive, reason = probe(url)
+        alive, reason = probe(url, headers)
         if alive:
             return True, ""
         if attempt + 1 < ATTEMPTS:
@@ -79,7 +106,10 @@ def is_alive(url: str) -> tuple[bool, str]:
 def check_all(channels: list[dict]) -> dict[str, dict]:
     status: dict[str, dict] = {}
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = {pool.submit(is_alive, channel["url"]): channel for channel in channels}
+        futures = {
+            pool.submit(is_alive, channel["url"], channel.get("headers")): channel
+            for channel in channels
+        }
         for future in as_completed(futures):
             channel = futures[future]
             alive, reason = future.result()
@@ -108,6 +138,7 @@ def render(config: dict, status: dict | None) -> tuple[str, int]:
             if status is not None and not status.get(channel["url"], {}).get("alive", False):
                 continue
             lines.append(extinf(channel))
+            lines.extend(extra_lines(channel))
             lines.append(channel["url"])
             count += 1
     return "\n".join(lines) + "\n", count
