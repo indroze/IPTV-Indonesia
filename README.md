@@ -106,6 +106,24 @@ URL ini langsung bisa dipakai di OTT Navigator dan TiviMate. Isinya ikut ter-upd
 
 Grup channel diambil dari `group-title`, jadi di TiviMate/OTT akan muncul grup 🇮🇩 News, 🇮🇩 Film & Hiburan, 🇮🇩 Lifestyle, 🇮🇩 Daerah, 🌍 News, 🌍 Sports & Lifestyle, dan 🇲🇾 Malaysia.
 
+## Player lain: OTT Player, VLC, Kodi, Smarters, dsb.
+
+Ganti player **tidak menolong** untuk channel yang tadi ditolak, karena hambatannya ada di server, bukan di aplikasi:
+
+- **401 Vision+** — server menolak permintaan tanpa token langganan. OTT Player, VLC, Kodi, Smarters, apa pun, akan dapat 401 yang sama. Yang dibutuhkan login/token Vision+, bukan player lain.
+- **DRM (Widevine / PlayReady / ClearKey)** — manifest `.mpd` memang terbuka, tapi segmen videonya terenkripsi. Player tanpa CDM + lisensi sah akan menampilkan hitam/error. Di praktiknya cuma Kodi + `inputstream.adaptive` dengan lisensi yang sah yang bisa, dan untuk Vision+/beIN lisensi itu tidak kita punya.
+
+Yang **memang berbeda** antar player:
+
+| Hal | TiviMate | OTT Player (web/Android) | VLC | Kodi |
+| --- | --- | --- | --- | --- |
+| Playlist M3U + EPG XMLTV | ya | ya | ya | ya (PVR IPTV Simple) |
+| Kirim Referer / User-Agent kustom | tidak | tidak | ya (`#EXTVLCOPT:http-referrer=`, `http-user-agent=`) | ya (`#EXTVLCOPT` / `#KODIPROP:inputstream.adaptive.stream_headers=`) |
+| DASH (`.mpd`) | tidak | terbatas | ya | ya |
+| Grup channel dari `group-title` | rapi | rapi | apa adanya | rapi |
+
+Konsekuensinya: channel yang butuh referer (mis. GTV lewat rctiplus, BeritaSatu, Mozaik) **bisa** jalan di VLC/Kodi tapi tidak di TiviMate/OTT Player — itu sebabnya playlist ini hanya memuat stream yang jalan tanpa header, supaya hasilnya sama di semua player. Kalau kamu mau versi khusus Kodi/VLC yang berisi channel ber-header, tinggal bilang; perlu file playlist terpisah plus penyesuaian script pengecekan supaya job harian tidak salah membuangnya.
+
 ## EPG
 
 ```
