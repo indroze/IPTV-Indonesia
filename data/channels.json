@@ -71,14 +71,6 @@
       "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
     },
     {
-      "name": "Trans7",
-      "id": "Trans7.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
-    },
-    {
       "name": "RTV",
       "id": "RTV.id",
       "group": "🇮🇩 Film & Hiburan",
@@ -344,13 +336,6 @@
       "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8"
     },
     {
-      "name": "Ashiil TV",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8"
-    },
-    {
       "name": "Banten TV",
       "group": "🇮🇩 Daerah",
       "country": "ID",
@@ -363,13 +348,6 @@
       "country": "ID",
       "language": "id",
       "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8"
-    },
-    {
-      "name": "Astro Blitar TV",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8"
     },
     {
       "name": "SMTV",
@@ -499,14 +477,6 @@
       "country": "ID",
       "language": "id",
       "url": "http://103.165.207.108:8000/play/a00b/index.m3u8"
-    },
-    {
-      "name": "Indosiar",
-      "id": "Indosiar.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "https://astatv.karaa.web.id/api/s/1053.m3u8"
     },
     {
       "name": "JTV Surabaya",
