@@ -17,15 +17,29 @@ Semua URL di `playlist.m3u` sudah dicek saat dibuat: yang tidak lagi mengembalik
 
 ## Daftar channel
 
-- **🇮🇩 News** (7): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV
-- **🇮🇩 Film & Hiburan** (8): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV
+- **🇮🇩 News** (8): TVRI, TVRI World, Metro TV, Magna Channel, CNN Indonesia, CNBC Indonesia, Nusantara TV, Kompas TV
+- **🇮🇩 Film & Hiburan** (11): Trans TV, Trans7, RTV, Moji, MDTV, BTV, Garuda TV, BRTV, RCTI, SCTV, Indosiar
 - **🇮🇩 Lifestyle** (7): Indonesiana TV, Dens Food Channel, Music Information Channel, TV Mu, DAAI TV, Rodja TV, Al Wafa Tarim TV
 - **🌍 News** (11): DW English, DW Español, France 24 English, France 24 Français, France 24 Español, France 24 Arabic, Al Jazeera Arabic, Al Jazeera English, Al Arabiya, Bloomberg TV+, Tagesschau
 - **🌍 Sports & Lifestyle** (2): Red Bull TV, NASA TV
 - **🇲🇾 Malaysia** (6): TV1, TV2, Okey, Sukan RTM, Berita RTM, Maah TV
-- **🇮🇩 Daerah** (23): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, Bungo TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV
+- **🇮🇩 Daerah** (24): Dhoho TV, Duta TV, Ficom Channel, TV9 Nusantara, TV Tabalong, MQTV, Kilisuci TV, Ashiil TV, Banten TV, BMSTV, Astro Blitar TV, Bungo TV, SMTV, Radar Tasikmalaya TV, Jambi TV, Salira TV, Caruban TV, Stara TV Jakarta, Rinjani TV, UGTV, U Channel, Surau TV, PKTV, JTV Surabaya
 
-Total **64 channel**, semuanya sudah dicek satu per satu (HTTP 200 + mengembalikan playlist HLS) sebelum dimasukkan.
+Total **69 channel**.
+
+## Tambahan dari repo dhanytv
+
+Saya pelajari <https://github.com/dhasap/dhanytv> (920+ channel, auto-update harian, punya EPG sendiri). Yang diambil ke sini hanya 5 channel FTA Indonesia yang kamu minta:
+
+| Channel | Sumber | Status saat dimasukkan |
+| --- | --- | --- |
+| Kompas TV | proxy `astatv.karaa.web.id` id 18 | terverifikasi hidup |
+| RCTI | `http://103.165.207.108:8000/play/a00e` | http-only, belum bisa dites dari sesi ini |
+| SCTV | `http://103.165.207.108:8000/play/a00b` | http-only, belum bisa dites |
+| Indosiar | proxy `astatv.karaa.web.id` id 1053 | upstream proxy sedang mati (ENOTFOUND) |
+| JTV Surabaya | `http://122.248.43.242:1935/JTVSURABAYA` | http-only, belum bisa dites |
+
+Empat yang bertanda belum terverifikasi akan dipastikan oleh job harian: kalau memang mati, otomatis dibuang dari playlist dan dari `data/channels.json`. Repo itu juga memuat restream channel berbayar (Vision+, beIN, SPOTV, Sportstars, HBO, Sky Sports) lewat IP/proxy — itu tidak saya ambil, alasannya sama dengan catatan di bawah.
 
 ## Soal Astro SuperSport (ASSP) dan EPL
 

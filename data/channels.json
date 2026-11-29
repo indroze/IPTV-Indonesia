@@ -489,6 +489,46 @@
       "country": "FR",
       "language": "ar",
       "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8"
+    },
+    {
+      "name": "Kompas TV",
+      "id": "KompasTV.id",
+      "group": "🇮🇩 News",
+      "country": "ID",
+      "language": "id",
+      "url": "https://astatv.karaa.web.id/api/s/18.m3u8"
+    },
+    {
+      "name": "RCTI",
+      "id": "RCTI.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "http://103.165.207.108:8000/play/a00e/index.m3u8"
+    },
+    {
+      "name": "SCTV",
+      "id": "SCTV.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "http://103.165.207.108:8000/play/a00b/index.m3u8"
+    },
+    {
+      "name": "Indosiar",
+      "id": "Indosiar.id",
+      "group": "🇮🇩 Film & Hiburan",
+      "country": "ID",
+      "language": "id",
+      "url": "https://astatv.karaa.web.id/api/s/1053.m3u8"
+    },
+    {
+      "name": "JTV Surabaya",
+      "id": "JTV.id",
+      "group": "🇮🇩 Daerah",
+      "country": "ID",
+      "language": "id",
+      "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
     }
   ]
 }
