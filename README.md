@@ -153,6 +153,19 @@ https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
 
 Saat ini yang memakai header: **tvOne** (dens.tv) dan **GTV** (rctiplus). Script juga mengirim header itu waktu mengecek, jadi job harian tidak salah membuangnya.
 
+## Kalau pakai VPN, kendala mana yang hilang?
+
+| Kendala | VPN menolong? | Sebabnya |
+| --- | --- | --- |
+| **403 CloudFront (geo-block)** — Premier Sports PH, 9X Jhakaas/Tashan, Al Mashhad, Akaal | **Ya** | murni berbasis IP; pakai server di negara channel itu (PH / IN / AE / UK) |
+| **Channel yang dikunci ke Indonesia** — Moji & MDTV (dens.tv), Indosiar, GTV (rctiplus), tvOne | **Ya** | ini yang paling relevan: kalau kamu di luar negeri, VPN ke Indonesia membuka kunci wilayahnya |
+| **Vision+ HTTP 401** | **Tidak** | itu token langganan, bukan wilayah. VPN ke Indonesia tetap 401 tanpa akun Vision+ berbayar |
+| **DRM (`cenc` / Widevine / PlayReady)** — beIN A+, tvN Movies, Miramax, Movies Now, MNX, BBC First | **Tidak** | kunci dekripsi datang dari lisensi, bukan dari IP. Tanpa lisensi sah tetap hitam |
+| **Restream IP pribadi** — `103.165.207.108`, `mov3.co`, `antm.dynu.net`, dll. | **Tidak relevan** | ditolak bukan karena negara, dan bukan sumber resmi |
+| **Stream yang memang mati** | **Tidak** | tidak ada hubungannya dengan jaringan |
+
+Catatan teknis: CloudFront kadang memblokir IP VPN/datacenter, jadi kalau 403 tetap muncul coba server lain di negara yang sama. Untuk Android TV, VPN harus aktif di perangkat TV-nya atau di router — VPN di HP tidak ikut melindungi TiviMate di TV. Kecepatan juga perlu stabil untuk HD.
+
 ## EPG
 
 ```
