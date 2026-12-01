@@ -47,28 +47,12 @@
       "url": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8"
     },
     {
-      "name": "CNN Indonesia",
-      "id": "CNNIndonesia.id",
-      "group": "🇮🇩 News",
-      "country": "ID",
-      "language": "id",
-      "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8"
-    },
-    {
       "name": "Nusantara TV",
       "id": "NusantaraTV.id",
       "group": "🇮🇩 News",
       "country": "ID",
       "language": "id",
       "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8"
-    },
-    {
-      "name": "Trans TV",
-      "id": "TransTV.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
     },
     {
       "name": "RTV",
