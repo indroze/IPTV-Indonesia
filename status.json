@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-01T07:36:56+00:00",
-  "total": 73,
-  "alive": 71,
-  "dead": 2,
+  "checked_at": "2026-12-02T14:23:47+00:00",
+  "total": 71,
+  "alive": 68,
+  "dead": 3,
   "channels": {
     "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8": {
       "name": "RTV",
@@ -28,6 +28,12 @@
       "alive": true,
       "reason": ""
     },
+    "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8": {
+      "name": "BTV",
+      "group": "🇮🇩 Film & Hiburan",
+      "alive": true,
+      "reason": ""
+    },
     "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8": {
       "name": "Metro TV",
       "group": "🇮🇩 News",
@@ -37,18 +43,6 @@
     "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8": {
       "name": "Magna Channel",
       "group": "🇮🇩 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8": {
-      "name": "BTV",
-      "group": "🇮🇩 Film & Hiburan",
-      "alive": true,
-      "reason": ""
-    },
-    "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8": {
-      "name": "Garuda TV",
-      "group": "🇮🇩 Film & Hiburan",
       "alive": true,
       "reason": ""
     },
@@ -64,27 +58,21 @@
       "alive": true,
       "reason": ""
     },
-    "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8": {
-      "name": "Dens Food Channel",
-      "group": "🇮🇩 Lifestyle",
-      "alive": true,
-      "reason": ""
-    },
-    "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8": {
-      "name": "BRTV",
+    "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8": {
+      "name": "Garuda TV",
       "group": "🇮🇩 Film & Hiburan",
-      "alive": true,
-      "reason": ""
-    },
-    "https://mic.siar.us/mic/live/mic.m3u8": {
-      "name": "Music Information Channel",
-      "group": "🇮🇩 Lifestyle",
       "alive": true,
       "reason": ""
     },
     "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8": {
       "name": "DW English",
       "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://mic.siar.us/mic/live/mic.m3u8": {
+      "name": "Music Information Channel",
+      "group": "🇮🇩 Lifestyle",
       "alive": true,
       "reason": ""
     },
@@ -100,8 +88,8 @@
       "alive": true,
       "reason": ""
     },
-    "https://e.siar.us/live/tvmu.m3u8": {
-      "name": "TV Mu",
+    "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8": {
+      "name": "Dens Food Channel",
       "group": "🇮🇩 Lifestyle",
       "alive": true,
       "reason": ""
@@ -109,6 +97,12 @@
     "https://tvstreamcast.com/indonesiana.m3u8": {
       "name": "Indonesiana TV",
       "group": "🇮🇩 Lifestyle",
+      "alive": true,
+      "reason": ""
+    },
+    "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8": {
+      "name": "BRTV",
+      "group": "🇮🇩 Film & Hiburan",
       "alive": true,
       "reason": ""
     },
@@ -124,6 +118,12 @@
       "alive": true,
       "reason": ""
     },
+    "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8": {
+      "name": "Red Bull TV",
+      "group": "🌍 Sports & Lifestyle",
+      "alive": true,
+      "reason": ""
+    },
     "https://live-hls-web-aja.getaj.net/AJA/index.m3u8": {
       "name": "Al Jazeera Arabic",
       "group": "🌍 News",
@@ -133,24 +133,6 @@
     "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8": {
       "name": "DW Español",
       "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8": {
-      "name": "Al Jazeera English",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": {
-      "name": "Tagesschau",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8": {
-      "name": "Red Bull TV",
-      "group": "🌍 Sports & Lifestyle",
       "alive": true,
       "reason": ""
     },
@@ -166,12 +148,6 @@
       "alive": true,
       "reason": ""
     },
-    "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8": {
-      "name": "DAAI TV",
-      "group": "🇮🇩 Lifestyle",
-      "alive": true,
-      "reason": ""
-    },
     "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2": {
       "name": "TV2",
       "group": "🇲🇾 Malaysia",
@@ -184,6 +160,12 @@
       "alive": true,
       "reason": ""
     },
+    "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8": {
+      "name": "Al Jazeera English",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
     "https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/playlist.m3u8?id=4": {
       "name": "Sukan RTM",
       "group": "🇲🇾 Malaysia",
@@ -193,6 +175,24 @@
     "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5": {
       "name": "Berita RTM",
       "group": "🇲🇾 Malaysia",
+      "alive": true,
+      "reason": ""
+    },
+    "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": {
+      "name": "Tagesschau",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8": {
+      "name": "DAAI TV",
+      "group": "🇮🇩 Lifestyle",
+      "alive": true,
+      "reason": ""
+    },
+    "https://e.siar.us/live/tvmu.m3u8": {
+      "name": "TV Mu",
+      "group": "🇮🇩 Lifestyle",
       "alive": true,
       "reason": ""
     },
@@ -232,30 +232,6 @@
       "alive": true,
       "reason": ""
     },
-    "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8": {
-      "name": "MQTV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8": {
-      "name": "Kilisuci TV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8": {
-      "name": "Banten TV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8": {
-      "name": "BMSTV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
     "https://e.siar.us/live/smtv.m3u8": {
       "name": "SMTV",
       "group": "🇮🇩 Daerah",
@@ -268,8 +244,32 @@
       "alive": true,
       "reason": ""
     },
-    "https://stream.carubantv.id/hls/0/stream.m3u8": {
-      "name": "Caruban TV",
+    "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8": {
+      "name": "MQTV",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8": {
+      "name": "Kilisuci TV",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8": {
+      "name": "BMSTV",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8": {
+      "name": "Jambi TV",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8": {
+      "name": "Surau TV",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
@@ -286,14 +286,8 @@
       "alive": true,
       "reason": ""
     },
-    "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8": {
-      "name": "Surau TV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8": {
-      "name": "Jambi TV",
+    "https://stream.carubantv.id/hls/0/stream.m3u8": {
+      "name": "Caruban TV",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
@@ -310,20 +304,20 @@
       "alive": true,
       "reason": ""
     },
-    "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8": {
-      "name": "France 24 Arabic",
-      "group": "🌍 News",
+    "https://srs.u-channel.tv/live/uchannel-tv.m3u8": {
+      "name": "U Channel",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8": {
+      "name": "Banten TV",
+      "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
     },
     "https://streaming.id18.tunnel.my.id/hls/stream.m3u8": {
       "name": "PKTV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://srs.u-channel.tv/live/uchannel-tv.m3u8": {
-      "name": "U Channel",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
@@ -334,39 +328,9 @@
       "alive": true,
       "reason": ""
     },
-    "https://rodjatv.com/rodjatv/live.m3u8": {
-      "name": "Rodja TV",
-      "group": "🇮🇩 Lifestyle",
-      "alive": true,
-      "reason": ""
-    },
     "https://bein-xtra-bein.amagi.tv/playlistR720P.m3u8": {
       "name": "beIN SPORTS XTRA",
       "group": "🌍 Sports & Lifestyle",
-      "alive": true,
-      "reason": ""
-    },
-    "http://103.165.207.108:8000/play/a00e/index.m3u8": {
-      "name": "RCTI",
-      "group": "🇮🇩 Film & Hiburan",
-      "alive": true,
-      "reason": ""
-    },
-    "http://103.165.207.108:8000/play/a00b/index.m3u8": {
-      "name": "SCTV",
-      "group": "🇮🇩 Film & Hiburan",
-      "alive": true,
-      "reason": ""
-    },
-    "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8": {
-      "name": "JTV Surabaya",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8": {
-      "name": "Al Arabiya English",
-      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
@@ -376,9 +340,9 @@
       "alive": true,
       "reason": ""
     },
-    "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8": {
-      "name": "GTV",
-      "group": "🇮🇩 Film & Hiburan",
+    "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8": {
+      "name": "JTV Surabaya",
+      "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
     },
@@ -388,20 +352,44 @@
       "alive": true,
       "reason": ""
     },
+    "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8": {
+      "name": "Al Arabiya English",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8": {
+      "name": "France 24 Arabic",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "http://103.165.207.108:8000/play/a00e/index.m3u8": {
+      "name": "RCTI",
+      "group": "🇮🇩 Film & Hiburan",
+      "alive": false,
+      "reason": "<urlopen error [Errno 111] Connection refused>"
+    },
     "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8": {
       "name": "Aflam",
       "group": "🌍 Movies & Entertainment",
       "alive": true,
       "reason": ""
     },
-    "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8": {
-      "name": "30A TV Classic Movies",
-      "group": "🌍 Movies & Entertainment",
+    "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8": {
+      "name": "GTV",
+      "group": "🇮🇩 Film & Hiburan",
       "alive": true,
       "reason": ""
     },
-    "https://30a-tv.com/feeds/vidaa/luxelife.m3u8": {
-      "name": "30A Luxe Life",
+    "http://103.165.207.108:8000/play/a00b/index.m3u8": {
+      "name": "SCTV",
+      "group": "🇮🇩 Film & Hiburan",
+      "alive": false,
+      "reason": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8": {
+      "name": "30A TV Classic Movies",
       "group": "🌍 Movies & Entertainment",
       "alive": true,
       "reason": ""
@@ -412,15 +400,27 @@
       "alive": true,
       "reason": ""
     },
-    "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8": {
-      "name": "48 Hours",
-      "group": "🌍 Movies & Entertainment",
-      "alive": true,
-      "reason": ""
+    "https://rodjatv.com/rodjatv/live.m3u8": {
+      "name": "Rodja TV",
+      "group": "🇮🇩 Lifestyle",
+      "alive": false,
+      "reason": "HTTP Error 404: Not Found"
     },
     "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8": {
       "name": "tvOne",
       "group": "🇮🇩 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://30a-tv.com/feeds/vidaa/luxelife.m3u8": {
+      "name": "30A Luxe Life",
+      "group": "🌍 Movies & Entertainment",
+      "alive": true,
+      "reason": ""
+    },
+    "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8": {
+      "name": "48 Hours",
+      "group": "🌍 Movies & Entertainment",
       "alive": true,
       "reason": ""
     },
@@ -429,20 +429,8 @@
       "group": "🌍 Movies & Entertainment",
       "alive": true,
       "reason": ""
-    },
-    "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8": {
-      "name": "Trans TV",
-      "group": "🇮🇩 Film & Hiburan",
-      "alive": false,
-      "reason": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
-    },
-    "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8": {
-      "name": "CNN Indonesia",
-      "group": "🇮🇩 News",
-      "alive": false,
-      "reason": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
     }
   },
   "aborted": false,
-  "pruned": 2
+  "pruned": 3
 }

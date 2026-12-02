@@ -28,10 +28,6 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
 #EXTINF:-1 tvg-id="BRTV.id" tvg-name="BRTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",RCTI
-http://103.165.207.108:8000/play/a00e/index.m3u8
-#EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",SCTV
-http://103.165.207.108:8000/play/a00b/index.m3u8
 #EXTINF:-1 tvg-id="GTV.id" tvg-name="GTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/
@@ -46,8 +42,6 @@ https://mic.siar.us/mic/live/mic.m3u8
 https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-#EXTINF:-1 tvg-name="Rodja TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Rodja TV
-https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-name="Al Wafa Tarim TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Al Wafa Tarim TV
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.id" tvg-name="DW English" tvg-country="DE" tvg-language="en" group-title="🌍 News",DW English

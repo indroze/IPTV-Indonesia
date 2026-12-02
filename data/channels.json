@@ -411,13 +411,6 @@
       "url": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8"
     },
     {
-      "name": "Rodja TV",
-      "group": "🇮🇩 Lifestyle",
-      "country": "ID",
-      "language": "id",
-      "url": "https://rodjatv.com/rodjatv/live.m3u8"
-    },
-    {
       "name": "Al Wafa Tarim TV",
       "group": "🇮🇩 Lifestyle",
       "country": "ID",
@@ -445,22 +438,6 @@
       "country": "ID",
       "language": "id",
       "url": "https://astatv.karaa.web.id/api/s/18.m3u8"
-    },
-    {
-      "name": "RCTI",
-      "id": "RCTI.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "http://103.165.207.108:8000/play/a00e/index.m3u8"
-    },
-    {
-      "name": "SCTV",
-      "id": "SCTV.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "http://103.165.207.108:8000/play/a00b/index.m3u8"
     },
     {
       "name": "JTV Surabaya",
