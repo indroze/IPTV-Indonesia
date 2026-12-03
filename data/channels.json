@@ -127,14 +127,6 @@
       "url": "https://mic.siar.us/mic/live/mic.m3u8"
     },
     {
-      "name": "TV Mu",
-      "id": "TVMu.id",
-      "group": "🇮🇩 Lifestyle",
-      "country": "ID",
-      "language": "id",
-      "url": "https://e.siar.us/live/tvmu.m3u8"
-    },
-    {
       "name": "DAAI TV",
       "id": "DAAITV.id",
       "group": "🇮🇩 Lifestyle",
@@ -376,13 +368,6 @@
       "url": "https://jakarta.staratv.id/hls/0/stream.m3u8"
     },
     {
-      "name": "Rinjani TV",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8"
-    },
-    {
       "name": "UGTV",
       "group": "🇮🇩 Daerah",
       "country": "ID",
@@ -511,13 +496,6 @@
       "country": "US",
       "language": "en",
       "url": "https://30a-tv.com/feeds/vidaa/luxelife.m3u8"
-    },
-    {
-      "name": "Cape Town TV",
-      "group": "🌍 Movies & Entertainment",
-      "country": "ZA",
-      "language": "en",
-      "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8"
     },
     {
       "name": "ARD-alpha",

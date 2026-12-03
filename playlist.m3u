@@ -38,8 +38,6 @@ https://tvstreamcast.com/indonesiana.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1 tvg-id="MusicInformationChannel.id" tvg-name="Music Information Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Music Information Channel
 https://mic.siar.us/mic/live/mic.m3u8
-#EXTINF:-1 tvg-id="TVMu.id" tvg-name="TV Mu" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",TV Mu
-https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-name="Al Wafa Tarim TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Al Wafa Tarim TV
@@ -116,8 +114,6 @@ https://live.salira.tv:3870/stream/play.m3u8
 https://stream.carubantv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-name="Stara TV Jakarta" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Stara TV Jakarta
 https://jakarta.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-name="Rinjani TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Rinjani TV
-https://rinjanitv.cloud/hls/tvkabel.m3u8
 #EXTINF:-1 tvg-name="UGTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
 #EXTINF:-1 tvg-name="U Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",U Channel
@@ -136,7 +132,5 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
 #EXTINF:-1 tvg-name="30A Luxe Life" tvg-country="US" tvg-language="en" group-title="🌍 Movies & Entertainment",30A Luxe Life
 https://30a-tv.com/feeds/vidaa/luxelife.m3u8
-#EXTINF:-1 tvg-name="Cape Town TV" tvg-country="ZA" tvg-language="en" group-title="🌍 Movies & Entertainment",Cape Town TV
-https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="ARD-alpha" tvg-country="DE" tvg-language="de" group-title="🌍 Movies & Entertainment",ARD-alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
