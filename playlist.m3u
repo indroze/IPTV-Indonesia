@@ -7,8 +7,6 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id" tvg-name="Magna Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NusantaraTV.id" tvg-name="Nusantara TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Nusantara TV
-https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KompasTV.id" tvg-name="Kompas TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Kompas TV
 https://astatv.karaa.web.id/api/s/18.m3u8
 #EXTINF:-1 tvg-id="tvOne.id" tvg-name="tvOne" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",tvOne
@@ -84,12 +82,6 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/playlist.m3u8?id=4
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 tvg-name="Maah TV" tvg-country="MY" tvg-language="ms" group-title="🇲🇾 Malaysia",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Dhoho TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Dhoho TV
-https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Duta TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Duta TV
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Ficom Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Ficom Channel
-https://v3.siar.us/ficomchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-name="TV9 Nusantara" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",TV9 Nusantara
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Tabalong" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",TV Tabalong
@@ -104,8 +96,6 @@ https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 #EXTINF:-1 tvg-name="SMTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",SMTV
 https://e.siar.us/live/smtv.m3u8
-#EXTINF:-1 tvg-name="Radar Tasikmalaya TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Radar Tasikmalaya TV
-https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Jambi TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-name="Salira TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Salira TV

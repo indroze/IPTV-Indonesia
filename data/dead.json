@@ -118,5 +118,46 @@
     "language": "en",
     "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
     "removed": "2026-12-03"
+  },
+  "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8": {
+    "name": "Nusantara TV",
+    "id": "NusantaraTV.id",
+    "group": "🇮🇩 News",
+    "country": "ID",
+    "language": "id",
+    "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+    "removed": "2026-12-04"
+  },
+  "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8": {
+    "name": "Dhoho TV",
+    "group": "🇮🇩 Daerah",
+    "country": "ID",
+    "language": "id",
+    "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+    "removed": "2026-12-04"
+  },
+  "https://dutatv.siar.us/dutatv/live/playlist.m3u8": {
+    "name": "Duta TV",
+    "group": "🇮🇩 Daerah",
+    "country": "ID",
+    "language": "id",
+    "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+    "removed": "2026-12-04"
+  },
+  "https://v3.siar.us/ficomchannel/live/playlist.m3u8": {
+    "name": "Ficom Channel",
+    "group": "🇮🇩 Daerah",
+    "country": "ID",
+    "language": "id",
+    "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
+    "removed": "2026-12-04"
+  },
+  "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8": {
+    "name": "Radar Tasikmalaya TV",
+    "group": "🇮🇩 Daerah",
+    "country": "ID",
+    "language": "id",
+    "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+    "removed": "2026-12-04"
   }
 }
