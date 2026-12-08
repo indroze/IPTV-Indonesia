@@ -7,8 +7,6 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id" tvg-name="Magna Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="KompasTV.id" tvg-name="Kompas TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",Kompas TV
-https://astatv.karaa.web.id/api/s/18.m3u8
 #EXTINF:-1 tvg-id="tvOne.id" tvg-name="tvOne" tvg-country="ID" tvg-language="id" group-title="🇮🇩 News",tvOne
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
@@ -38,8 +36,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 https://mic.siar.us/mic/live/mic.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-#EXTINF:-1 tvg-name="Al Wafa Tarim TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Al Wafa Tarim TV
-https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.id" tvg-name="DW English" tvg-country="DE" tvg-language="en" group-title="🌍 News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-name="DW Español" tvg-country="DE" tvg-language="es" group-title="🌍 News",DW Español
@@ -88,8 +84,6 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 #EXTINF:-1 tvg-name="MQTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Kilisuci TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Kilisuci TV
-https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-name="Banten TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Banten TV
 https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-name="BMSTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",BMSTV
