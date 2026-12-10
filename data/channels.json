@@ -79,14 +79,6 @@
       "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8"
     },
     {
-      "name": "Garuda TV",
-      "id": "GarudaTV.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8"
-    },
-    {
       "name": "BRTV",
       "id": "BRTV.id",
       "group": "🇮🇩 Film & Hiburan",

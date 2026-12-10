@@ -192,5 +192,14 @@
     "language": "id",
     "url": "https://astatv.karaa.web.id/api/s/18.m3u8",
     "removed": "2026-12-08"
+  },
+  "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8": {
+    "name": "Garuda TV",
+    "id": "GarudaTV.id",
+    "group": "🇮🇩 Film & Hiburan",
+    "country": "ID",
+    "language": "id",
+    "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+    "removed": "2026-12-10"
   }
 }
