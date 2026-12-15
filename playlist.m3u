@@ -18,8 +18,6 @@ https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="MDTV.id" tvg-name="MDTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",MDTV
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
-#EXTINF:-1 tvg-id="BTV.id" tvg-name="BTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BTV
-https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
 #EXTINF:-1 tvg-id="BRTV.id" tvg-name="BRTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="GTV.id" tvg-name="GTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",GTV
@@ -96,8 +94,6 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 https://jakarta.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-name="UGTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
-#EXTINF:-1 tvg-name="U Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",U Channel
-https://srs.u-channel.tv/live/uchannel-tv.m3u8
 #EXTINF:-1 tvg-name="Surau TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Surau TV
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="JTV.id" tvg-name="JTV Surabaya" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",JTV Surabaya

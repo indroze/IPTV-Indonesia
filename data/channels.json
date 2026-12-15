@@ -71,14 +71,6 @@
       "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8"
     },
     {
-      "name": "BTV",
-      "id": "BTV.id",
-      "group": "🇮🇩 Film & Hiburan",
-      "country": "ID",
-      "language": "id",
-      "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8"
-    },
-    {
       "name": "BRTV",
       "id": "BRTV.id",
       "group": "🇮🇩 Film & Hiburan",
@@ -314,13 +306,6 @@
       "country": "ID",
       "language": "id",
       "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8"
-    },
-    {
-      "name": "U Channel",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "https://srs.u-channel.tv/live/uchannel-tv.m3u8"
     },
     {
       "name": "Surau TV",
