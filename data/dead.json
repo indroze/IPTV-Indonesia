@@ -227,5 +227,22 @@
     "language": "id",
     "url": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
     "removed": "2026-12-15"
+  },
+  "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8": {
+    "name": "NASA TV",
+    "group": "🌍 Sports & Lifestyle",
+    "country": "US",
+    "language": "en",
+    "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+    "removed": "2026-12-16"
+  },
+  "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8": {
+    "name": "JTV Surabaya",
+    "id": "JTV.id",
+    "group": "🇮🇩 Daerah",
+    "country": "ID",
+    "language": "id",
+    "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+    "removed": "2026-12-16"
   }
 }

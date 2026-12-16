@@ -177,13 +177,6 @@
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
     },
     {
-      "name": "NASA TV",
-      "group": "🌍 Sports & Lifestyle",
-      "country": "US",
-      "language": "en",
-      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"
-    },
-    {
       "name": "TV1",
       "id": "TV1",
       "group": "🇲🇾 Malaysia",
@@ -327,14 +320,6 @@
       "country": "FR",
       "language": "ar",
       "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8"
-    },
-    {
-      "name": "JTV Surabaya",
-      "id": "JTV.id",
-      "group": "🇮🇩 Daerah",
-      "country": "ID",
-      "language": "id",
-      "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
     },
     {
       "name": "beIN SPORTS XTRA",
