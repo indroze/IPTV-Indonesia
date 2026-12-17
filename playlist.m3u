@@ -20,10 +20,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
 #EXTINF:-1 tvg-id="BRTV.id" tvg-name="BRTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="GTV.id" tvg-name="GTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",GTV
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/
-https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 #EXTINF:-1 tvg-id="IndonesianaTV.id" tvg-name="Indonesiana TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Indonesiana TV
 https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 tvg-id="DensFoodChannel.id" tvg-name="Dens Food Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Dens Food Channel
@@ -76,12 +72,8 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 #EXTINF:-1 tvg-name="MQTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Banten TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Banten TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-name="BMSTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",BMSTV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
-#EXTINF:-1 tvg-name="SMTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",SMTV
-https://e.siar.us/live/smtv.m3u8
 #EXTINF:-1 tvg-name="Jambi TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-name="Salira TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Daerah",Salira TV
