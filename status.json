@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-24T21:55:07+00:00",
-  "total": 47,
+  "checked_at": "2026-12-25T21:54:14+00:00",
+  "total": 46,
   "alive": 46,
-  "dead": 1,
+  "dead": 0,
   "channels": {
-    "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8": {
-      "name": "TVRI",
-      "group": "🇮🇩 News",
+    "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8": {
+      "name": "RTV",
+      "group": "🇮🇩 Film & Hiburan",
       "alive": true,
       "reason": ""
     },
@@ -16,9 +16,39 @@
       "alive": true,
       "reason": ""
     },
+    "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8": {
+      "name": "TVRI",
+      "group": "🇮🇩 News",
+      "alive": true,
+      "reason": ""
+    },
     "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8": {
       "name": "TVRI World",
       "group": "🇮🇩 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8": {
+      "name": "DW English",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8": {
+      "name": "France 24 English",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8": {
+      "name": "DW Español",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8": {
+      "name": "France 24 Français",
+      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
@@ -40,39 +70,9 @@
       "alive": true,
       "reason": ""
     },
-    "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8": {
-      "name": "DW English",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8": {
-      "name": "DW Español",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8": {
-      "name": "France 24 Français",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8": {
-      "name": "France 24 English",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://www.bloomberg.com/media-manifest/streams/us.m3u8": {
-      "name": "Bloomberg TV+",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8": {
-      "name": "Al Arabiya",
-      "group": "🌍 News",
+    "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8": {
+      "name": "Dens Food Channel",
+      "group": "🇮🇩 Lifestyle",
       "alive": true,
       "reason": ""
     },
@@ -82,9 +82,9 @@
       "alive": true,
       "reason": ""
     },
-    "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8": {
-      "name": "Dens Food Channel",
-      "group": "🇮🇩 Lifestyle",
+    "https://www.bloomberg.com/media-manifest/streams/us.m3u8": {
+      "name": "Bloomberg TV+",
+      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
@@ -94,20 +94,20 @@
       "alive": true,
       "reason": ""
     },
+    "https://live-hls-web-aja.getaj.net/AJA/index.m3u8": {
+      "name": "Al Jazeera Arabic",
+      "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
     "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8": {
       "name": "Red Bull TV",
       "group": "🌍 Sports & Lifestyle",
       "alive": true,
       "reason": ""
     },
-    "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": {
-      "name": "Tagesschau",
-      "group": "🌍 News",
-      "alive": true,
-      "reason": ""
-    },
-    "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8": {
-      "name": "Al Jazeera English",
+    "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8": {
+      "name": "Al Arabiya",
       "group": "🌍 News",
       "alive": true,
       "reason": ""
@@ -118,9 +118,15 @@
       "alive": true,
       "reason": ""
     },
-    "https://live-hls-web-aja.getaj.net/AJA/index.m3u8": {
-      "name": "Al Jazeera Arabic",
+    "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": {
+      "name": "Tagesschau",
       "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3": {
+      "name": "Okey",
+      "group": "🇲🇾 Malaysia",
       "alive": true,
       "reason": ""
     },
@@ -130,9 +136,9 @@
       "alive": true,
       "reason": ""
     },
-    "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3": {
-      "name": "Okey",
-      "group": "🇲🇾 Malaysia",
+    "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8": {
+      "name": "Al Jazeera English",
+      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
@@ -148,12 +154,6 @@
       "alive": true,
       "reason": ""
     },
-    "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8": {
-      "name": "RTV",
-      "group": "🇮🇩 Film & Hiburan",
-      "alive": true,
-      "reason": ""
-    },
     "https://hls.maahtv.live/hls/stream.m3u8": {
       "name": "Maah TV",
       "group": "🇲🇾 Malaysia",
@@ -166,14 +166,14 @@
       "alive": true,
       "reason": ""
     },
-    "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8": {
-      "name": "TV Tabalong",
+    "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8": {
+      "name": "MQTV",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
     },
-    "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8": {
-      "name": "MQTV",
+    "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8": {
+      "name": "TV Tabalong",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
@@ -181,18 +181,6 @@
     "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8": {
       "name": "BMSTV",
       "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8": {
-      "name": "Jambi TV",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
-    "https://static.france24.com/live/F24_ES_HI_HLS/live_tv.m3u8": {
-      "name": "France 24 Español",
-      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
@@ -205,6 +193,12 @@
     "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8": {
       "name": "France 24 Arabic",
       "group": "🌍 News",
+      "alive": true,
+      "reason": ""
+    },
+    "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8": {
+      "name": "Jambi TV",
+      "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
     },
@@ -232,14 +226,26 @@
       "alive": true,
       "reason": ""
     },
-    "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8": {
-      "name": "48 Hours",
-      "group": "🌍 Movies & Entertainment",
+    "https://jakarta.staratv.id/hls/0/stream.m3u8": {
+      "name": "Stara TV Jakarta",
+      "group": "🇮🇩 Daerah",
+      "alive": true,
+      "reason": ""
+    },
+    "https://static.france24.com/live/F24_ES_HI_HLS/live_tv.m3u8": {
+      "name": "France 24 Español",
+      "group": "🌍 News",
       "alive": true,
       "reason": ""
     },
     "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8": {
       "name": "Aflam",
+      "group": "🌍 Movies & Entertainment",
+      "alive": true,
+      "reason": ""
+    },
+    "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8": {
+      "name": "48 Hours",
       "group": "🌍 Movies & Entertainment",
       "alive": true,
       "reason": ""
@@ -250,29 +256,17 @@
       "alive": true,
       "reason": ""
     },
-    "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8": {
-      "name": "30A TV Classic Movies",
-      "group": "🌍 Movies & Entertainment",
-      "alive": true,
-      "reason": ""
-    },
-    "https://jakarta.staratv.id/hls/0/stream.m3u8": {
-      "name": "Stara TV Jakarta",
-      "group": "🇮🇩 Daerah",
-      "alive": true,
-      "reason": ""
-    },
     "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8": {
       "name": "UGTV",
       "group": "🇮🇩 Daerah",
       "alive": true,
       "reason": ""
     },
-    "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8": {
-      "name": "DAAI TV",
-      "group": "🇮🇩 Lifestyle",
-      "alive": false,
-      "reason": "HTTP Error 404: Not Found"
+    "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8": {
+      "name": "30A TV Classic Movies",
+      "group": "🌍 Movies & Entertainment",
+      "alive": true,
+      "reason": ""
     },
     "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8": {
       "name": "ARD-alpha",
@@ -288,5 +282,5 @@
     }
   },
   "aborted": false,
-  "pruned": 1
+  "pruned": 0
 }
