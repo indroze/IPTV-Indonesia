@@ -12,14 +12,10 @@ https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|User-Agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
-#EXTINF:-1 tvg-id="RTV.id" tvg-name="RTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",RTV
-https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 #EXTINF:-1 tvg-id="Moji.id" tvg-name="Moji" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="MDTV.id" tvg-name="MDTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",MDTV
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
-#EXTINF:-1 tvg-id="BRTV.id" tvg-name="BRTV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Film & Hiburan",BRTV
-https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="IndonesianaTV.id" tvg-name="Indonesiana TV" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Indonesiana TV
 https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 tvg-id="DensFoodChannel.id" tvg-name="Dens Food Channel" tvg-country="ID" tvg-language="id" group-title="🇮🇩 Lifestyle",Dens Food Channel
